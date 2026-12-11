@@ -1,0 +1,6 @@
+{
+  "name": "وب‌سایت رسمی ابراهیم قبله آرباطان",
+  "description": "پایگاه رسمی ادبی، پژوهشی و آموزشی ابراهیم قبله آرباطان؛ شاعر، نویسنده، پژوهشگر ادبیات فارسی و کارشناس امور اجتماعی دانشگاه تبریز.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

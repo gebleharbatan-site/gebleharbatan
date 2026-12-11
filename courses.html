@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دوره‌ها و کارگاه‌های آموزشی | ابراهیم قبله آرباطان</title>
+  <meta name="description" content="دوره‌های برگزارشده و برنامه‌های آموزشی آینده ابراهیم قبله آرباطان در زمینه عروض، قافیه، شعر و نویسندگی.">
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Top Institutional Bar -->
+  <div class="bg-light-primary text-light-on-primary border-b border-accent">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-accent text-body-md" aria-hidden="true">menu_book</span>
+        <span class="font-label text-label-sm">پایگاه رسمی آثار، پژوهش‌ها و برنامه‌های آموزشی ابراهیم قبله آرباطان</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-gutter-md">
+        <span class="font-label text-label-sm text-light-on-primary-container">شاعر، پژوهشگر ادبیات فارسی و مدرس عروض و قافیه</span>
+        <a href="./contact.html" class="font-label text-label-sm text-accent hover:underline">ارتباط مستقیم</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header -->
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+      <a href="./index.html" class="flex items-center gap-gutter-sm shrink-0">
+        <div class="w-11 h-11 rounded bg-light-primary text-light-on-primary flex items-center justify-center border border-accent shrink-0" aria-hidden="true">
+          <svg viewBox="0 0 40 40" class="w-7 h-7" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 5L29 14L20 33L11 14L20 5Z" stroke="#B8875A" stroke-width="1.8" stroke-linejoin="round"></path>
+            <path d="M20 5V21" stroke="#B8875A" stroke-width="1.6"></path>
+            <circle cx="20" cy="22" r="2" fill="#FFFFFF"></circle>
+            <path d="M8 34H32" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-light-primary leading-tight">ابراهیم قبله آرباطان</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant">ادبیات، پژوهش، آموزش و فرهنگ</span>
+        </div>
+      </a>
+
+      <nav aria-label="منوی اصلی" class="hidden xl:flex items-center gap-gutter-md">
+        <a href="./index.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">خانه</a>
+        <a href="./about.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">درباره من</a>
+        <a href="./resume.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">رزومه</a>
+        <a href="./books.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">کتاب‌ها و تألیفات</a>
+        <a href="./research.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">مقالات و پژوهش‌ها</a>
+        <a href="./achievements.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">فعالیت‌ها و افتخارات</a>
+        <a href="./courses.html" class="font-label text-label-md text-light-primary border-b-2 border-accent py-1 whitespace-nowrap">دوره‌های آموزشی</a>
+        <a href="./news.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">اخبار و رویدادها</a>
+        <a href="./contact.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">تماس با من</a>
+      </nav>
+
+      <button id="mobile-menu-btn" type="button" aria-label="باز کردن منوی ناوبری" aria-expanded="false" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-light-primary hover:bg-light-surface-container">
+        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden xl:hidden border-t border-light-outline-variant bg-light-surface-container-lowest">
+      <nav aria-label="منوی موبایل" class="max-w-7xl mx-auto px-gutter-md py-gutter-md grid grid-cols-1 sm:grid-cols-2 gap-gutter-xs">
+        <a href="./index.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">خانه</a>
+        <a href="./about.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">درباره من</a>
+        <a href="./resume.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">رزومه و سوابق</a>
+        <a href="./books.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">کتاب‌ها و تألیفات</a>
+        <a href="./research.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">مقالات و پژوهش‌ها</a>
+        <a href="./achievements.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">فعالیت‌ها و افتخارات</a>
+        <a href="./courses.html" class="px-gutter-md py-2.5 rounded bg-light-secondary-container text-light-primary font-label text-label-lg">دوره‌های آموزشی</a>
+        <a href="./news.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">اخبار و رویدادها</a>
+        <a href="./contact.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">تماس با من</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Page Header -->
+    <section class="bg-light-primary text-light-on-primary py-gutter-xl border-b-4 border-accent">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-xs font-label text-label-sm text-light-on-primary-container">
+          <a href="./index.html" class="hover:text-light-on-primary">خانه</a>
+          <span>/</span>
+          <span class="text-accent">دوره‌ها و کارگاه‌های آموزشی</span>
+        </div>
+        <h1 class="font-display text-display-md-mobile md:text-display-md text-light-on-primary">دوره‌ها و کارگاه‌های آموزشی</h1>
+        <p class="font-body text-body-lg text-light-on-primary-container max-w-prose">
+          معرفی دوره‌های برگزارشده مستند، برنامه‌های آموزشی آینده و فرم آماده پیش‌ثبت‌نام متقاضیان.
+        </p>
+      </div>
+    </section>
+
+    <!-- A. Conducted Courses (دوره‌های برگزارشده) -->
+    <section class="py-section bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-tertiary">بخش اول</span>
+          <h2 class="font-headline text-headline-lg text-light-primary">دوره‌های برگزارشده</h2>
+        </div>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg md:p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5">
+            <img src="./assets/images/duck-ai-image-2026-11-04-05-12-d0ad6e.jpg" alt="پوستر آموزش رایگان عروض و قافیه شعر" class="w-full h-auto rounded border border-light-outline-variant">
+          </div>
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span class="px-gutter-sm py-1 rounded-full bg-success text-on-success font-label text-label-sm">برگزارشده</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant">مدیریت امور اجتماعی دانشگاه تبریز</span>
+            </div>
+            <h3 class="font-headline text-headline-md text-light-primary">آموزش رایگان عروض و قافیه شعر</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              دوره تخصصی و کاملاً رایگان آموزش وزن، عروض و قافیه شعر فارسی ویژه دانشگاهیان دانشگاه تبریز با تدریس استاد ابراهیم قبله آرباطان.
+            </p>
+            <dl class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm">
+              <div><dt class="text-light-on-surface-variant">موضوع:</dt><dd class="text-light-primary font-label">عروض و قافیه شعر فارسی</dd></div>
+              <div><dt class="text-light-on-surface-variant">مخاطبان:</dt><dd class="text-light-primary font-label">دانشگاهیان دانشگاه تبریز</dd></div>
+              <div><dt class="text-light-on-surface-variant">محل هماهنگی:</dt><dd class="text-light-primary font-label">ساختمان شهید باکری، طبقه همکف، اتاق ۱۰۹</dd></div>
+              <div><dt class="text-light-on-surface-variant">مدت و تاریخ دقیق:</dt><dd class="text-light-on-surface-variant font-label">نیازمند تکمیل در بایگانی</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- B. Upcoming Courses (دوره‌های آینده) -->
+    <section class="py-section bg-light-surface-container-low border-y border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-tertiary">بخش دوم — برنامه‌های در دست تنظیم</span>
+          <h2 class="font-headline text-headline-lg text-light-primary">دوره‌های آینده</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            عناوین زیر به‌عنوان الگوهای قابل ویرایش برای برنامه‌های آینده درج شده‌اند و تاریخ دقیق برگزاری متعاقباً اعلام خواهد شد.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Placeholder Course 1 -->
+          <article class="card-hover bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="px-gutter-sm py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm">به‌زودی اعلام می‌شود</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant">حضوری یا آنلاین</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-primary">کارگاه مقدماتی و پیشرفته عروض و قافیه</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                آشنایی ساختاریافته با اوزان عروضی، تقطیع هجایی و قواعد قافیه و ردیف در شعر کلاسیک فارسی.
+              </p>
+              <dl class="flex flex-col gap-gutter-xs text-body-sm bg-light-surface-container-low p-gutter-md rounded border border-light-outline-variant">
+                <div><strong class="text-light-primary">مدرس:</strong> ابراهیم قبله آرباطان</div>
+                <div><strong class="text-light-primary">اهداف و سرفصل‌ها:</strong> مبانی وزن، شناخت بحور، رفع اشکالات وزنی</div>
+                <div><strong class="text-light-primary">مخاطبان:</strong> شاعران جوان، دانشجویان و علاقه‌مندان ادبیات</div>
+                <div><strong class="text-light-primary">مدت، تاریخ شروع و مهلت ثبت‌نام:</strong> به‌زودی اعلام می‌شود</div>
+              </dl>
+            </div>
+            <a href="#course-registration" data-select-course="کارگاه مقدماتی و پیشرفته عروض و قافیه" class="w-full text-center py-2.5 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              پیش‌ثبت‌نام و اعلام آمادگی
+            </a>
+          </article>
+
+          <!-- Placeholder Course 2 -->
+          <article class="card-hover bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="px-gutter-sm py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm">به‌زودی اعلام می‌شود</span>
+                <span class="font-label text-label-sm text-light-on-surface-variant">حضوری یا آنلاین</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-light-primary">کارگاه نگارش متون ادبی و فنون سخنوری</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                تجربه‌آموزی در نگارش متون ادبی ویژه مجریان، سخنوران و برنامه‌های فرهنگی و رسانه‌ای.
+              </p>
+              <dl class="flex flex-col gap-gutter-xs text-body-sm bg-light-surface-container-low p-gutter-md rounded border border-light-outline-variant">
+                <div><strong class="text-light-primary">مدرس:</strong> ابراهیم قبله آرباطان</div>
+                <div><strong class="text-light-primary">اهداف و سرفصل‌ها:</strong> ساختار متن ادبی، انتخاب واژگان، پیوند شعر و نثر در اجرا</div>
+                <div><strong class="text-light-primary">مخاطبان:</strong> مجریان، فعالان فرهنگی و علاقه‌مندان نویسندگی</div>
+                <div><strong class="text-light-primary">مدت، تاریخ شروع و مهلت ثبت‌نام:</strong> به‌زودی اعلام می‌شود</div>
+              </dl>
+            </div>
+            <a href="#course-registration" data-select-course="کارگاه نگارش متون ادبی و فنون سخنوری" class="w-full text-center py-2.5 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              پیش‌ثبت‌نام و اعلام آمادگی
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. Course Registration & D. Educational Experience -->
+    <section id="course-registration" class="py-section bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Registration Form -->
+        <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-light-primary">فرم درخواست شرکت در دوره</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant">
+            توجه: این وب‌سایت به‌صورت ایستا (Static) طراحی شده است؛ اطلاعات این فرم در مرورگر شما بررسی و آماده می‌شود و روی هیچ سروری ذخیره یا ارسال نمی‌شود.
+          </p>
+
+          <form id="course-form" class="flex flex-col gap-gutter-md" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">نام و نام خانوادگی *</span>
+                <input id="reg-name" type="text" required placeholder="نام و نام خانوادگی" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">شماره تماس *</span>
+                <input id="reg-phone" type="tel" required placeholder="0914xxxxxxx" dir="ltr" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-right focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">ایمیل</span>
+                <input id="reg-email" type="email" placeholder="example@domain.ir" dir="ltr" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-right focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface">انتخاب دوره *</span>
+                <select id="reg-course" required class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  <option value="">انتخاب کنید...</option>
+                  <option value="کارگاه مقدماتی و پیشرفته عروض و قافیه">کارگاه مقدماتی و پیشرفته عروض و قافیه (به‌زودی)</option>
+                  <option value="کارگاه نگارش متون ادبی و فنون سخنوری">کارگاه نگارش متون ادبی و فنون سخنوری (به‌زودی)</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-on-surface">توضیحات تکمیلی</span>
+              <textarea id="reg-notes" rows="3" placeholder="سابقه ادبی یا پرسش‌های خود را بنویسید..." class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+            </label>
+
+            <div id="course-form-msg" class="hidden p-gutter-md rounded font-body text-body-sm"></div>
+
+            <button type="submit" class="self-start px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              آماده‌سازی درخواست شرکت در دوره
+            </button>
+          </form>
+        </div>
+
+        <!-- D. Educational Experience -->
+        <aside class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-light-primary">رویکرد و تجربه آموزشی</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            رویکرد آموزشی ابراهیم قبله آرباطان بر پیوند میان دانش دانشگاهی ادبیات فارسی (عروض، قافیه و بلاغت) و تجربه عملی سرودن شعر در جشنواره‌های ملی و رسانه‌ای استوار است.
+          </p>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            تجربه برگزاری دوره‌های رایگان عروض و قافیه در دانشگاه تبریز و داوری جشنواره‌های ادبی دانشگاهی، امکان آموزش کاربردی و گام‌به‌گام را برای دانشجویان و شاعران جوان فراهم آورده است.
+          </p>
+          <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface-variant">
+            برای هماهنگی مستقیم دوره‌های دانشگاهی یا سازمانی: <span class="tabular-nums text-light-primary font-label">۰۴۱۳۳۳۹۳۱۹۰</span> یا <span class="tabular-nums text-light-primary font-label">۰۹۱۴۸۳۲۸۱۳۶</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Institutional Footer -->
+  <footer class="bg-light-primary text-light-on-primary border-t-4 border-accent">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-headline-sm text-light-on-primary">ابراهیم قبله آرباطان</h3>
+        <p class="font-body text-body-sm text-light-on-primary-container">شاعر، نویسنده، پژوهشگر ادبیات فارسی و کارشناس امور اجتماعی دانشگاه تبریز.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h4 class="font-label text-label-lg text-accent">صفحات اصلی</h4>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-primary-container">
+          <li><a href="./index.html" class="hover:text-light-on-primary">صفحه اصلی</a></li>
+          <li><a href="./about.html" class="hover:text-light-on-primary">درباره من</a></li>
+          <li><a href="./resume.html" class="hover:text-light-on-primary">رزومه و سوابق حرفه‌ای</a></li>
+          <li><a href="./achievements.html" class="hover:text-light-on-primary">فعالیت‌ها و افتخارات</a></li>
+          <li><a href="./contact.html" class="hover:text-light-on-primary">تماس با من</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h4 class="font-label text-label-lg text-accent">آثار، پژوهش و آموزش</h4>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-primary-container">
+          <li><a href="./books.html" class="hover:text-light-on-primary">کتاب‌ها و تألیفات</a></li>
+          <li><a href="./research.html" class="hover:text-light-on-primary">مقالات و پژوهش‌ها</a></li>
+          <li><a href="./courses.html" class="hover:text-light-on-primary">دوره‌ها و کارگاه‌های آموزشی</a></li>
+          <li><a href="./news.html" class="hover:text-light-on-primary">اخبار و رویدادها</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h4 class="font-label text-label-lg text-accent">راه‌های ارتباطی مستند</h4>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-primary-container">
+          <li class="tabular-nums">همراه و پیام‌رسان: ۰۹۱۴۸۳۲۸۱۳۶</li>
+          <li class="tabular-nums">تلفن دفتر: ۰۴۱۳۳۳۹۳۱۹۰</li>
+          <li>دفتر: دانشگاه تبریز، ساختمان شهید باکری، طبقه همکف، اتاق ۱۰۹</li>
+          <li dir="ltr" class="text-right">Instagram: @arbatan41 | @mojri1000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm font-label text-label-sm text-light-on-primary-container">
+        <span>© ۱۴۰۵ ابراهیم قبله آرباطان — تمامی حقوق محفوظ است.</span>
+        <span>بایگانی رسمی ادبی، پژوهشی و آموزشی</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" aria-label="بازگشت به بالای صفحه" class="fixed bottom-5 left-5 z-30 w-11 h-11 rounded-full bg-light-primary text-light-on-primary border border-accent shadow-md flex items-center justify-center opacity-0 pointer-events-none translate-y-2 transition-all duration-surface-enter hover:bg-light-primary-container">
+    <span class="material-symbols-outlined text-headline-sm rotate-90" aria-hidden="true">arrow_back</span>
+  </button>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

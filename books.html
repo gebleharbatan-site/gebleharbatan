@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>کتاب‌ها و تألیفات | ابراهیم قبله آرباطان</title>
+  <meta name="description" content="فهرست کامل کتاب‌ها، مجموعه‌های شعر، داستان و آثار مکتوب ابراهیم قبله آرباطان.">
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Top Institutional Bar -->
+  <div class="bg-light-primary text-light-on-primary border-b border-accent">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-2 flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-accent text-body-md" aria-hidden="true">menu_book</span>
+        <span class="font-label text-label-sm">پایگاه رسمی آثار، پژوهش‌ها و برنامه‌های آموزشی ابراهیم قبله آرباطان</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-gutter-md">
+        <span class="font-label text-label-sm text-light-on-primary-container">شاعر، پژوهشگر ادبیات فارسی و مدرس عروض و قافیه</span>
+        <a href="./contact.html" class="font-label text-label-sm text-accent hover:underline">ارتباط مستقیم</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Sticky Header -->
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+      <a href="./index.html" class="flex items-center gap-gutter-sm shrink-0">
+        <div class="w-11 h-11 rounded bg-light-primary text-light-on-primary flex items-center justify-center border border-accent shrink-0" aria-hidden="true">
+          <svg viewBox="0 0 40 40" class="w-7 h-7" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 5L29 14L20 33L11 14L20 5Z" stroke="#B8875A" stroke-width="1.8" stroke-linejoin="round"></path>
+            <path d="M20 5V21" stroke="#B8875A" stroke-width="1.6"></path>
+            <circle cx="20" cy="22" r="2" fill="#FFFFFF"></circle>
+            <path d="M8 34H32" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-sm text-light-primary leading-tight">ابراهیم قبله آرباطان</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant">ادبیات، پژوهش، آموزش و فرهنگ</span>
+        </div>
+      </a>
+
+      <nav aria-label="منوی اصلی" class="hidden xl:flex items-center gap-gutter-md">
+        <a href="./index.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">خانه</a>
+        <a href="./about.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">درباره من</a>
+        <a href="./resume.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">رزومه</a>
+        <a href="./books.html" class="font-label text-label-md text-light-primary border-b-2 border-accent py-1 whitespace-nowrap">کتاب‌ها و تألیفات</a>
+        <a href="./research.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">مقالات و پژوهش‌ها</a>
+        <a href="./achievements.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">فعالیت‌ها و افتخارات</a>
+        <a href="./courses.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">دوره‌های آموزشی</a>
+        <a href="./news.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">اخبار و رویدادها</a>
+        <a href="./contact.html" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary py-1 whitespace-nowrap">تماس با من</a>
+      </nav>
+
+      <button id="mobile-menu-btn" type="button" aria-label="باز کردن منوی ناوبری" aria-expanded="false" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-light-primary hover:bg-light-surface-container">
+        <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden xl:hidden border-t border-light-outline-variant bg-light-surface-container-lowest">
+      <nav aria-label="منوی موبایل" class="max-w-7xl mx-auto px-gutter-md py-gutter-md grid grid-cols-1 sm:grid-cols-2 gap-gutter-xs">
+        <a href="./index.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">خانه</a>
+        <a href="./about.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">درباره من</a>
+        <a href="./resume.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">رزومه و سوابق</a>
+        <a href="./books.html" class="px-gutter-md py-2.5 rounded bg-light-secondary-container text-light-primary font-label text-label-lg">کتاب‌ها و تألیفات</a>
+        <a href="./research.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">مقالات و پژوهش‌ها</a>
+        <a href="./achievements.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">فعالیت‌ها و افتخارات</a>
+        <a href="./courses.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">دوره‌های آموزشی</a>
+        <a href="./news.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">اخبار و رویدادها</a>
+        <a href="./contact.html" class="px-gutter-md py-2.5 rounded text-light-on-surface hover:bg-light-surface-container font-label text-label-lg">تماس با من</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Page Header -->
+    <section class="bg-light-primary text-light-on-primary py-gutter-xl border-b-4 border-accent">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-xs font-label text-label-sm text-light-on-primary-container">
+          <a href="./index.html" class="hover:text-light-on-primary">خانه</a>
+          <span>/</span>
+          <span class="text-accent">کتاب‌ها و تألیفات</span>
+        </div>
+        <h1 class="font-display text-display-md-mobile md:text-display-md text-light-on-primary">کتاب‌ها و تألیفات</h1>
+        <p class="font-body text-body-lg text-light-on-primary-container max-w-prose">
+          مجموعه آثار مکتوب، کتاب‌های شعر، داستان، آثار کودک و متون ادبی منتشرشده یا در دست انتشار ابراهیم قبله آرباطان.
+        </p>
+      </div>
+    </section>
+
+    <!-- Featured Book Showcase -->
+    <section class="py-section bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low p-gutter-sm">
+            <img src="./assets/images/1-1-dbb4e4.jpg" alt="طرح جلد کتاب مجموعه شعر مجریان و سخنوران" class="w-full h-auto rounded object-cover">
+          </div>
+          <div class="rounded-md overflow-hidden border border-light-outline-variant bg-light-surface-container-low p-gutter-sm">
+            <img src="./assets/images/7-c7b366.jpg" alt="جلد کامل پشت و روی کتاب مجموعه شعر مجریان و سخنوران" class="w-full h-auto rounded object-cover">
+          </div>
+        </div>
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <span class="inline-flex self-start px-gutter-sm py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm">اثر شاخص و دارای جلد مستند</span>
+          <h2 class="font-display text-display-md-mobile md:text-display-md text-light-primary">مجموعه شعر مجریان و سخنوران</h2>
+          <p class="font-mono text-mono-sm text-light-on-surface-variant" dir="ltr">A Collection of Poems By Presenters And Speakers — Ebrahim Ghebleh Arbatan</p>
+          <dl class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-md">
+            <div><dt class="text-light-on-surface-variant text-body-sm">شاعر:</dt><dd class="text-light-primary font-label">ابراهیم قبله آرباطان</dd></div>
+            <div><dt class="text-light-on-surface-variant text-body-sm">دسته‌بندی:</dt><dd class="text-light-primary font-label">مجموعه شعر (ویژه اجرا و سخنوری)</dd></div>
+            <div><dt class="text-light-on-surface-variant text-body-sm">شابک (ISBN):</dt><dd class="text-light-primary font-mono text-mono-sm" dir="ltr">978-622-3522-23-9</dd></div>
+            <div><dt class="text-light-on-surface-variant text-body-sm">سال انتشار:</dt><dd class="text-light-on-surface-variant font-label">نیازمند تکمیل از شناسنامه کتاب</dd></div>
+          </dl>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+            مجموعه‌ای از اشعار مناسبتی، آیینی، اجتماعی و خانوادگی سروده‌شده برای مجریان، سخنوران و برنامه‌های فرهنگی و رسمی.
+          </p>
+          <div class="p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant font-body text-body-sm text-light-on-surface-variant">
+            صفحه اینستاگرامی کتاب: <span dir="ltr" class="font-mono text-light-primary">@mojri1000</span> • همراه و پیام‌رسان جهت تهیه: <span class="tabular-nums text-light-primary">۰۹۱۴۸۳۲۸۱۳۶</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Filter & Complete Book Gallery -->
+    <section class="py-section bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <h2 class="font-headline text-headline-lg text-light-primary">فهرست کامل آثار و تألیفات</h2>
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="دسته‌بندی کتاب‌ها">
+            <button type="button" data-filter="all" aria-pressed="true" class="filter-btn px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">همه آثار</button>
+            <button type="button" data-filter="poetry" aria-pressed="false" class="filter-btn px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:border-light-primary transition-colors duration-state-change">شعر</button>
+            <button type="button" data-filter="children" aria-pressed="false" class="filter-btn px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:border-light-primary transition-colors duration-state-change">ادبیات کودک</button>
+            <button type="button" data-filter="prose" aria-pressed="false" class="filter-btn px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:border-light-primary transition-colors duration-state-change">داستان و متون ادبی</button>
+            <button type="button" data-filter="upcoming" aria-pressed="false" class="filter-btn px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:border-light-primary transition-colors duration-state-change">زیر چاپ / در دست تألیف</button>
+          </div>
+        </div>
+
+        <div id="books-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Book 1 -->
+          <article data-category="poetry" class="book-card card-hover bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full overflow-hidden rounded border border-light-outline-variant">
+                <img src="./assets/images/1-1-dbb4e4.jpg" alt="مجموعه شعر مجریان و سخنوران" class="w-full h-full object-cover">
+              </div>
+              <span class="font-label text-label-sm text-light-tertiary">مجموعه شعر</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">مجموعه شعر مجریان و سخنوران</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">نویسنده: ابراهیم قبله آرباطان • شابک: ۹۷۸۶۲۲۳۵۲۲۲۳۹</p>
+            </div>
+            <button type="button" onclick="openBookModal('مجموعه شعر مجریان و سخنوران', 'ابراهیم قبله آرباطان', 'مجموعه شعر', 'شابک: 978-622-3522-23-9 • ناشر و سال نشر: نیازمند تکمیل از شناسنامه کتاب', 'مجموعه اشعار ویژه مجریان و سخنوران برنامه‌های فرهنگی، آیینی و اجتماعی.', './assets/images/7-c7b366.jpg')" class="w-full py-2.5 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              مشاهده جزئیات
+            </button>
+          </article>
+
+          <!-- Book 2 -->
+          <article data-category="poetry" class="book-card card-hover bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded bg-light-primary text-light-on-primary p-gutter-md flex flex-col justify-between border border-accent">
+                <span class="font-label text-label-sm text-accent">مجموعه شعر دانشگاهی</span>
+                <h4 class="font-headline text-headline-md">کتاب شعر کاشیان</h4>
+                <span class="font-label text-label-sm text-light-on-primary-container">نیازمند تصویر جلد</span>
+              </div>
+              <span class="font-label text-label-sm text-light-tertiary">شعر مشترک</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">کتاب شعر کاشیان</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">مجموعه شعر ابراهیم قبله آرباطان و شاعران دانشگاه قم.</p>
+            </div>
+            <button type="button" onclick="openBookModal('کتاب شعر کاشیان', 'ابراهیم قبله آرباطان و شاعران دانشگاه قم', 'مجموعه شعر', 'اطلاعات ناشر و سال انتشار: نیازمند تکمیل در بایگانی', 'مجموعه شعر مشترک سروده‌شده در دوران تحصیل در دانشگاه قم.', '')" class="w-full py-2.5 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              مشاهده جزئیات
+            </button>
+          </article>
+
+          <!-- Book 3 -->
+          <article data-category="prose" class="book-card card-hover bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded bg-light-primary-container text-light-on-primary p-gutter-md flex flex-col justify-between border border-accent">
+                <span class="font-label text-label-sm text-accent">داستان</span>
+                <h4 class="font-headline text-headline-md">کتاب داستان سراب</h4>
+                <span class="font-label text-label-sm text-light-on-primary-container">نیازمند تصویر جلد</span>
+              </div>
+              <span class="font-label text-label-sm text-light-tertiary">داستان</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">کتاب داستان سراب</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">تألیف ابراهیم قبله آرباطان • ثبت‌شده در فهرست آثار تا ۱۴۰۴.</p>
+            </div>
+            <button type="button" onclick="openBookModal('کتاب داستان سراب', 'ابراهیم قبله آرباطان', 'داستان', 'اطلاعات ناشر و سال انتشار: نیازمند تکمیل در بایگانی', 'اثر داستانی تألیف‌شده توسط ابراهیم قبله آرباطان.', '')" class="w-full py-2.5 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              مشاهده جزئیات
+            </button>
+          </article>
+
+          <!-- Book 4 -->
+          <article data-category="children" class="book-card card-hover bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded bg-light-primary text-light-on-primary p-gutter-md flex flex-col justify-between border border-accent">
+                <span class="font-label text-label-sm text-accent">شعر کودک — حوزه هنری</span>
+                <h4 class="font-headline text-headline-md">کودک فلسطینی</h4>
+                <span class="font-label text-label-sm text-light-on-primary-container">نیازمند تصویر جلد</span>
+              </div>
+              <span class="font-label text-label-sm text-light-tertiary">ادبیات کودک</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">کتاب شعر «کودک فلسطینی»</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">تألیف برای کودکان از طرف حوزه هنری استان.</p>
+            </div>
+            <button type="button" onclick="openBookModal('کتاب شعر «کودک فلسطینی»', 'ابراهیم قبله آرباطان', 'ادبیات کودک', 'نهاد منتشرکننده: حوزه هنری استان • سال انتشار: نیازمند تکمیل', 'کتاب شعر ویژه کودکان با موضوع کودک فلسطینی، منتشرشده از سوی حوزه هنری استان.', '')" class="w-full py-2.5 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              مشاهده جزئیات
+            </button>
+          </article>
+
+          <!-- Book 5 -->
+          <article data-category="children" class="book-card card-hover bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded bg-light-primary text-light-on-primary p-gutter-md flex flex-col justify-between border border-accent">
+                <span class="font-label text-label-sm text-accent">شعر کودک — حوزه هنری</span>
+                <h4 class="font-headline text-headline-md">برای امام زمان</h4>
+                <span class="font-label text-label-sm text-light-on-primary-container">نیازمند تصویر جلد</span>
+              </div>
+              <span class="font-label text-label-sm text-light-tertiary">ادبیات کودک و آیینی</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">کتاب شعر «برای امام زمان»</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">تألیف برای کودکان از طرف حوزه هنری استان.</p>
+            </div>
+            <button type="button" onclick="openBookModal('کتاب شعر «برای امام زمان»', 'ابراهیم قبله آرباطان', 'ادبیات کودک و آیینی', 'نهاد منتشرکننده: حوزه هنری استان • سال انتشار: نیازمند تکمیل', 'مجموعه شعر آیینی ویژه کودکان، منتشرشده از سوی حوزه هنری استان.', '')" class="w-full py-2.5 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              مشاهده جزئیات
+            </button>
+          </article>
+
+          <!-- Book 6 -->
+          <article data-category="children" class="book-card card-hover bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded bg-light-primary text-light-on-primary p-gutter-md flex flex-col justify-between border border-accent">
+                <span class="font-label text-label-sm text-accent">شعر کودک — حوزه هنری</span>
+                <h4 class="font-headline text-headline-md">پدر! از خون تو نمی‌گذرم</h4>
+                <span class="font-label text-label-sm text-light-on-primary-container">نیازمند تصویر جلد</span>
+              </div>
+              <span class="font-label text-label-sm text-light-tertiary">ادبیات کودک و پایداری</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">کتاب شعر «پدر! از خون تو نمی‌گذرم»</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">تألیف برای کودکان از طرف حوزه هنری استان.</p>
+            </div>
+            <button type="button" onclick="openBookModal('کتاب شعر «پدر! از خون تو نمی‌گذرم»', 'ابراهیم قبله آرباطان', 'ادبیات کودک و پایداری', 'نهاد منتشرکننده: حوزه هنری استان • سال انتشار: نیازمند تکمیل', 'کتاب شعر ویژه کودکان در حوزه ادبیات پایداری، منتشرشده از سوی حوزه هنری استان.', '')" class="w-full py-2.5 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              مشاهده جزئیات
+            </button>
+          </article>
+
+          <!-- Book 7 (40+ Radio/TV books) -->
+          <article data-category="prose" class="book-card card-hover bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded bg-light-primary-container text-light-on-primary p-gutter-md flex flex-col justify-between border border-accent">
+                <span class="font-label text-label-sm text-accent">صدا و سیمای مرکز</span>
+                <h4 class="font-headline text-headline-md">مجموعه کتاب‌های «اشارات»</h4>
+                <span class="font-label text-label-sm text-light-on-primary-container">بیش از ۴۰ عنوان کتاب</span>
+              </div>
+              <span class="font-label text-label-sm text-light-tertiary">متون ادبی رسانه‌ای</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">آثار چاپ‌شده در مجموعه «اشارات»</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">چاپ آثار در بیش از ۴۰ عنوان کتاب صدا و سیمای مرکز مورد استفاده مجریان کشور.</p>
+            </div>
+            <button type="button" onclick="openBookModal('مجموعه کتاب‌های «اشارات» (بیش از ۴۰ عنوان)', 'ابراهیم قبله آرباطان (مشارکت در تألیف متون ادبی)', 'متون ادبی رسانه‌ای', 'نهاد: صدا و سیمای مرکز • موجود در کتابخانه‌های صدا و سیمای استان‌ها', 'متون ادبی ویژه اجرا که تمام مجریان کشور از آن استفاده می‌کنند و در کتابخانه‌های صدا و سیمای استان‌ها موجود است.', '')" class="w-full py-2.5 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              مشاهده جزئیات
+            </button>
+          </article>
+
+          <!-- Book 8 (In progress) -->
+          <article data-category="upcoming" class="book-card card-hover bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded bg-light-surface-container-high text-light-primary p-gutter-md flex flex-col justify-between border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-tertiary">در دست تألیف</span>
+                <h4 class="font-headline text-headline-md">ده شب در کربلا</h4>
+                <span class="font-label text-label-sm text-light-on-surface-variant">به قلم ادبی و به سه زبان</span>
+              </div>
+              <span class="font-label text-label-sm text-light-tertiary">در دست تألیف</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">کتاب «ده شب در کربلا»</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">اثری ادبی به سه زبان که مراحل تألیف آن در دست انجام است.</p>
+            </div>
+            <button type="button" onclick="openBookModal('کتاب «ده شب در کربلا»', 'ابراهیم قبله آرباطان', 'ادبیات آیینی — سه‌زبانه', 'وضعیت: در دست تألیف', 'کتابی با قلم ادبی و به سه زبان؛ اطلاعات ناشر و زمان انتشار پس از چاپ تکمیل می‌شود.', '')" class="w-full py-2.5 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              مشاهده جزئیات
+            </button>
+          </article>
+
+          <!-- Book 9 (In press) -->
+          <article data-category="upcoming" class="book-card card-hover bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="aspect-[4/3] w-full rounded bg-light-surface-container-high text-light-primary p-gutter-md flex flex-col justify-between border border-light-outline-variant">
+                <span class="font-label text-label-sm text-light-tertiary">زیر چاپ</span>
+                <h4 class="font-headline text-headline-md">دو عنوان مجموعه اشعار آیینی</h4>
+                <span class="font-label text-label-sm text-light-on-surface-variant">به‌زودی منتشر می‌شود</span>
+              </div>
+              <span class="font-label text-label-sm text-light-tertiary">شعر آیینی — زیر چاپ</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">دو عنوان مجموعه اشعار آیینی</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant">دو مجموعه شعر آیینی در مرحله زیر چاپ طبق سوابق مستند تا سال ۱۴۰۴.</p>
+            </div>
+            <button type="button" onclick="openBookModal('دو عنوان مجموعه اشعار آیینی', 'ابراهیم قبله آرباطان', 'شعر آیینی', 'وضعیت: زیر چاپ', 'عنوان دقیق هر جلد، ناشر و شابک پس از انتشار رسمی در این بخش درج خواهد شد.', '')" class="w-full py-2.5 rounded border border-light-primary text-light-primary font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+              مشاهده جزئیات
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Book Detail Modal -->
+  <div id="book-modal" data-modal-backdrop class="hidden fixed inset-0 z-50 bg-light-primary/80 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-book-title">
+    <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md max-w-2xl w-full p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-sm">
+        <div>
+          <span id="modal-book-cat" class="font-label text-label-sm text-light-tertiary block"></span>
+          <h3 id="modal-book-title" class="font-headline text-headline-md text-light-primary"></h3>
+        </div>
+        <button type="button" data-modal-close onclick="closeBookModal()" aria-label="بستن جزئیات کتاب" class="w-9 h-9 rounded-full border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container shrink-0">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="modal-book-img-wrap" class="hidden rounded overflow-hidden border border-light-outline-variant">
+        <img id="modal-book-img" src="" alt="" class="w-full h-auto object-cover">
+      </div>
+      <p class="font-label text-label-md text-light-primary">پدیدآورنده: <span id="modal-book-author" class="font-body text-light-on-surface-variant"></span></p>
+      <p id="modal-book-meta" class="font-body text-body-sm text-light-on-surface-variant bg-light-surface-container-low p-gutter-sm rounded border border-light-outline-variant"></p>
+      <p id="modal-book-desc" class="font-body text-body-md text-light-on-surface-variant"></p>
+    </div>
+  </div>
+
+  <!-- Global Institutional Footer -->
+  <footer class="bg-light-primary text-light-on-primary border-t-4 border-accent">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-headline-sm text-light-on-primary">ابراهیم قبله آرباطان</h3>
+        <p class="font-body text-body-sm text-light-on-primary-container">شاعر، نویسنده، پژوهشگر ادبیات فارسی و کارشناس امور اجتماعی دانشگاه تبریز.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h4 class="font-label text-label-lg text-accent">صفحات اصلی</h4>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-primary-container">
+          <li><a href="./index.html" class="hover:text-light-on-primary">صفحه اصلی</a></li>
+          <li><a href="./about.html" class="hover:text-light-on-primary">درباره من</a></li>
+          <li><a href="./resume.html" class="hover:text-light-on-primary">رزومه و سوابق حرفه‌ای</a></li>
+          <li><a href="./achievements.html" class="hover:text-light-on-primary">فعالیت‌ها و افتخارات</a></li>
+          <li><a href="./contact.html" class="hover:text-light-on-primary">تماس با من</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h4 class="font-label text-label-lg text-accent">آثار، پژوهش و آموزش</h4>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-primary-container">
+          <li><a href="./books.html" class="hover:text-light-on-primary">کتاب‌ها و تألیفات</a></li>
+          <li><a href="./research.html" class="hover:text-light-on-primary">مقالات و پژوهش‌ها</a></li>
+          <li><a href="./courses.html" class="hover:text-light-on-primary">دوره‌ها و کارگاه‌های آموزشی</a></li>
+          <li><a href="./news.html" class="hover:text-light-on-primary">اخبار و رویدادها</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h4 class="font-label text-label-lg text-accent">راه‌های ارتباطی مستند</h4>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-primary-container">
+          <li class="tabular-nums">همراه و پیام‌رسان: ۰۹۱۴۸۳۲۸۱۳۶</li>
+          <li class="tabular-nums">تلفن دفتر: ۰۴۱۳۳۳۹۳۱۹۰</li>
+          <li>دفتر: دانشگاه تبریز، ساختمان شهید باکری، طبقه همکف، اتاق ۱۰۹</li>
+          <li dir="ltr" class="text-right">Instagram: @arbatan41 | @mojri1000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm font-label text-label-sm text-light-on-primary-container">
+        <span>© ۱۴۰۵ ابراهیم قبله آرباطان — تمامی حقوق محفوظ است.</span>
+        <span>بایگانی رسمی ادبی، پژوهشی و آموزشی</span>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" type="button" aria-label="بازگشت به بالای صفحه" class="fixed bottom-5 left-5 z-30 w-11 h-11 rounded-full bg-light-primary text-light-on-primary border border-accent shadow-md flex items-center justify-center opacity-0 pointer-events-none translate-y-2 transition-all duration-surface-enter hover:bg-light-primary-container">
+    <span class="material-symbols-outlined text-headline-sm rotate-90" aria-hidden="true">arrow_back</span>
+  </button>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>

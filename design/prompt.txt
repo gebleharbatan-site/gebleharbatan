@@ -1,0 +1,34 @@
+پرامپت خروجی گرفتن سایت از گوگل استیچ به استودیوی گوگل
+Preserve the imported Stitch design exactly as closely as possible.
+Convert the nine Stitch screens into one complete, functional Persian RTL personal academic and literary website for Ebrahim Ghebla Arbatani (ابراهیم قبله آرباطان).
+Use the uploaded files and documents as the primary source of all website content, including biography, academic and professional background, books, publications, research articles, achievements, activities, courses, photographs and other records.
+IMPORTANT: The final project must be ready for direct deployment to GitHub Pages using Drag and Drop.
+Do not create a React, Vite, TypeScript, Node.js or framework-based project.
+Do not require any build step.
+Do not require npm.
+Use only deployment-ready HTML, CSS and vanilla JavaScript.
+Create the final project with a structure similar to:
+index.html
+about.html
+resume.html
+books.html
+research.html
+achievements.html
+courses.html
+news.html
+contact.html
+assets/
+All navigation, animations, visual effects, hover interactions, responsive behavior, image galleries, sliders and interactive elements must work directly after uploading the files to GitHub Pages.
+Preserve the original Stitch design, layout, colors, typography, spacing, visual identity and responsive behavior as closely as possible.
+The website must be fully Persian, right-to-left (RTL), and use the Vazirmatn font.
+Use the official University of Tabriz website (https://tabrizu.ac.ir/fa) only as a visual and structural reference for its academic and institutional design. Do not copy its logo or imply official affiliation.
+IMPORTANT CONTENT REQUIREMENTS:
+Use only the information available in the uploaded files. Do not invent or add any biographies, dates, academic degrees, books, articles, awards, achievements, courses, institutional affiliations or contact information that are not supported by the source documents.
+Preserve the original titles of books and academic articles accurately.
+Use the supplied photographs, book covers, certificates, posters and other images in their appropriate sections. Do not alter the person's facial identity or replace original photographs with generated images.
+Clearly distinguish academic publications, research activities, certificates, awards and other achievements according to the actual source documents.
+Do not create fake registration or contact form submissions. All interactive elements must function honestly without claiming that information has been sent or stored unless an actual backend service exists.
+The downloaded ZIP must contain the complete website, all required HTML, CSS, JavaScript, images, fonts and assets, and must be immediately deployable to GitHub Pages without compilation, building, conversion, installation or terminal commands.
+Ensure all internal links and asset paths are relative and work correctly on GitHub Pages, including when the website is deployed inside a repository subdirectory.
+Before final delivery, check that all nine pages exist, all navigation links work, all images load correctly, and the website is responsive on desktop, tablet and mobile devices.
+Deliver the final complete project as one downloadable ZIP file, ready for direct upload to GitHub Pages. You can hotlink images from the html
